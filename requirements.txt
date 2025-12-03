@@ -1,0 +1,10 @@
+sentence-transformers
+langchain
+faiss-cpu # or faiss-gpu if you have a compatible GPU
+numpy
+requests
+PyMuPDF
+python-docx
+python-pptx
+openpyxl
+watchdog
